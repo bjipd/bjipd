@@ -1,4 +1,4 @@
-## Hi, I am I.D.
+## Something about computers
 💻- A Multifaceted Software Engineer 
 
 🌱 About Me:
