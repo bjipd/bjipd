@@ -2,7 +2,7 @@
 💻- A Multifaceted Software Engineer 
 
 🌱 About Me:
-🎯 Sciences, Arts and History are my favourite pieces of this world.
+🎯 Sciences, Arts and History are my favourite pieces of existence.
 
 ## Contact
 📫 Reach me through:  📧 [Email](dikeox11@gmail.com) 
